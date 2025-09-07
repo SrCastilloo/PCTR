@@ -15,6 +15,16 @@ public class App {
             System.out.println(e);
         }
 
+
+        try {
+            Coche co = new Coche("12234","15042002");
+            System.out.println(co.obtenerMatricula());
+
+        } catch (Exception e) {
+            System.out.println(e);
+
+        }
+
     }
 
 }
